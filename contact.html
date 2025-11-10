@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Kruthika M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <div class="container nav">
+      <a class="brand" href="index.html">KRUTHIKA M</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-main">
+    <h2>Let's connect</h2>
+    <p>Feel free to reach out — I'm open to internships, entry-level roles, and collaborations.</p>
+
+    <div class="contact-grid">
+      <form class="contact-form" onsubmit="handleContact(event)">
+        <label for="name">Name</label>
+        <input id="name" required placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input id="email" type="email" required placeholder="you@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="6" placeholder="Short message..."></textarea>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Send Message</button>
+          <button class="btn ghost" type="reset">Reset</button>
+        </div>
+      </form>
+
+      <aside class="contact-side">
+        <div class="contact-card">
+          <h4>Contact Info</h4>
+          <p><strong>Phone:</strong> +91 8867460565</p>
+          <p><strong>Email:</strong> <a href="mailto:kruthimkruthika@gmail.com">kruthimkruthika@gmail.com</a></p>
+          <p><strong>Location:</strong> Bangalore, India</p>
+
+          <h5>Social</h5>
+          <p><a href="http://linkedin.com/in/kruthika-m-4628b1273" target="_blank">LinkedIn</a></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year4"></span> Kruthika M</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
